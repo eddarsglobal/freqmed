@@ -3,7 +3,7 @@
  * Admission remains hard denied in duplex.c. A future admitted revision must
  * bind independently verified safety evidence, real-time stop and lifecycle. */
 #include <CoreAudio/CoreAudio.h>
-#include "duplex.h"
+#include "mac_profile.h"
 #include <stdlib.h>
 #include <string.h>
 typedef struct {
@@ -11,6 +11,7 @@ typedef struct {
     AudioDeviceIOProcID in_proc,out_proc;
     FMOutputSpec in,out;
     FMDuplex *path;
+    FMNative7Pair bound;
     int in_attempted,out_attempted;
 } FMNative7;
 static int buffer_ok(const AudioBufferList *list,const FMOutputSpec *s){
@@ -45,11 +46,11 @@ static OSStatus output_proc(AudioObjectID id,const AudioTimeStamp *now,
 }
 /* One control owner. Context and path remain allocated until the OS has
  * released both IOProc IDs and every control worker has joined. */
-FMNative7 *fm_native7_create(AudioDeviceID in_id,AudioDeviceID out_id,
-                            const FMOutputSpec *in,const FMOutputSpec *out){
-    if(!in_id||!out_id||in_id==out_id||!fm_output_compatible(in)||!fm_output_compatible(out))return NULL;
+FMNative7 *fm_native7_create(const FMNative7Pair *pair){
+    if(!fm_native7_layout_ready(pair))return NULL;
+    const FMOutputSpec *in=&pair->in.logical,*out=&pair->out.logical;
     FMNative7 *p=calloc(1,sizeof(*p));if(!p)return NULL;
-    p->in_id=in_id;p->out_id=out_id;p->in=*in;p->out=*out;
+    p->bound=*pair;p->in_id=pair->in.device;p->out_id=pair->out.device;p->in=*in;p->out=*out;
     p->path=fm_duplex_create(in,out);if(!p->path){free(p);return NULL;}return p;
 }
 int fm_native7_submit(FMNative7 *p,const double *mono,size_t frames){
@@ -87,6 +88,10 @@ OSStatus fm_native7_start(FMNative7 *p){
      * descriptors, interlocks and a primed/scheduled producer. */
     if(!p||!fm_duplex_physical_allowed()||fm_duplex_stopped(p->path)||
        p->in_proc||p->out_proc)return kAudioHardwareIllegalOperationError;
+    FMNative7Pair fresh={0};
+    if(!fm_native7_capture(&fresh)||!fm_native7_pair_equal(&p->bound,&fresh)||
+       !fm_native7_layout_ready(&fresh)||fresh.in.running||fresh.out.running||
+       fresh.in.opposite_streams!=0||fresh.out.opposite_streams!=0)return kAudioHardwareIllegalOperationError;
     AudioDeviceIOProc ic=input_proc,oc=output_proc;
     OSStatus s=AudioDeviceCreateIOProcID(p->in_id,ic,p,&p->in_proc);
     if(s!=noErr||!p->in_proc)goto fail;
