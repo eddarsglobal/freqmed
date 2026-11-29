@@ -14,18 +14,18 @@ static void checked(int rc){if(rc)abort();}
 static void lock(Sync *s){checked(pthread_mutex_lock(&s->mutex));}
 static void unlock(Sync *s){checked(pthread_mutex_unlock(&s->mutex));}
 static void wake(Sync *s){checked(pthread_cond_broadcast(&s->cond));}
-static void wait(Sync *s){checked(pthread_cond_wait(&s->cond,&s->mutex));}
+static void fm_scheduler_wait(Sync *s){checked(pthread_cond_wait(&s->cond,&s->mutex));}
 static void fail(Sync *s){s->failed=1;s->stop=1;wake(s);}
 static void *worker(void *arg){
     Worker *w=arg;Sync *s=w->s;unsigned bit=1U<<w->lane;
     for(uint64_t k=0;k<s->limit;k++){
-        lock(s);while(!s->stop&&s->seq!=k)wait(s);
+        lock(s);while(!s->stop&&s->seq!=k)fm_scheduler_wait(s);
         if(s->stop){unlock(s);break;}unlock(s);
         int ok=s->lane(s->ctx,w->lane,0,k);
         lock(s);if(!ok)fail(s);
         if(s->stop){unlock(s);break;}
         s->ready|=bit;wake(s);
-        while(!s->stop&&!s->release)wait(s);
+        while(!s->stop&&!s->release)fm_scheduler_wait(s);
         if(s->stop){unlock(s);break;}unlock(s);
         ok=s->lane(s->ctx,w->lane,1,k);
         lock(s);if(!ok)fail(s);
@@ -45,13 +45,13 @@ FMScheduleReceipt fm_schedule_run(uint64_t rounds,FMLaneWork lane,FMOwnerWork ow
         r.started++;
     }
     if(r.started==2)for(uint64_t k=0;k<rounds;k++){
-        lock(&s);while(!s.stop&&s.ready!=3U)wait(&s);
+        lock(&s);while(!s.stop&&s.ready!=3U)fm_scheduler_wait(&s);
         if(s.stop){unlock(&s);break;}unlock(&s);
         int ok=owner(ctx,k);
         lock(&s);if(!ok)fail(&s);
         if(s.stop){unlock(&s);break;}
         s.release=1;wake(&s);
-        while(!s.stop&&s.done!=3U)wait(&s);
+        while(!s.stop&&s.done!=3U)fm_scheduler_wait(&s);
         if(s.stop){unlock(&s);break;}
         r.rounds++;s.seq++;s.ready=0;s.done=0;s.release=0;wake(&s);unlock(&s);
     }
