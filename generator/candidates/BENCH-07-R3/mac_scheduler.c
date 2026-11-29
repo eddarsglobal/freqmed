@@ -1,5 +1,6 @@
 /* SPDX-License-Identifier: Apache-2.0 */
 /* POSIX workers and live read-only HAL descriptors, not native audio callbacks. */
+#define _POSIX_C_SOURCE 200809L
 #include "scheduler.h"
 #include "runtime_mac_prefix.inc"
 #include <pthread.h>
@@ -42,7 +43,8 @@ static int scenario(Work *w,const FMReadinessProfile *a,const FMReadinessProfile
     if(!w->r)return 0;
     *s=fm_schedule_run(16,lane_work,dispatch,w);
     /* Return from scheduler proves both created workers joined or process aborted.
-       Only the owner closes the runtime, after worker access has ceased. */
+       Only the owner touches runtime internals. An earlier owner-side refusal may
+       already have closed them; worker buffers remain live until both joins. */
     FMPrivateReceipt before=fm_private_receipt(w->r);
     if(!before.closed)fm_private_stop(w->r,s->failed?FM_R3_FAULT:FM_R3_STOP);
     *r=fm_private_receipt(w->r);
