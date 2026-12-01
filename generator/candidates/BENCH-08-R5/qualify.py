@@ -100,9 +100,9 @@ def deploy(args):
     print("BENCH08_R5_PREFLIGHT=PASS_LOCAL_PRECHECK",flush=True)
     if not args.deploy:
         print("BENCH08_R5_INSTALLATION=NOT_REQUESTED",flush=True);return 0
-    with open("/dev/tty","r+") as tty:
-        tty.write("Installer FREQMED sur l'unique iPhone USB "+d["model"]+" ? Saisir INSTALL FREQMED : ");tty.flush()
-        if tty.readline().strip()!="INSTALL FREQMED":raise ValueError("INSTALL_NOT_APPROVED")
+    with open("/dev/tty","w") as prompt, open("/dev/tty","r") as answer:
+        prompt.write("Installer FREQMED sur l'unique iPhone USB "+d["model"]+" ? Saisir INSTALL FREQMED : ");prompt.flush()
+        if answer.readline().strip()!="INSTALL FREQMED":raise ValueError("INSTALL_NOT_APPROVED")
     if devices(work)!=[d] or installed(work,d):raise ValueError("DEVICE_OR_APP_CHANGED")
     if expiry.tzinfo is None:expiry=expiry.replace(tzinfo=timezone.utc)
     if expiry<=datetime.now(timezone.utc):raise ValueError("PROFILE_EXPIRED")
