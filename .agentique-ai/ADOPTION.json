@@ -1,14 +1,14 @@
 {
   "schema": "agentique-ai.adoption.v1",
-  "distribution": "1.0.0",
+  "distribution": "1.1.0",
   "master_repository": "eddarsglobal/AGENTIQUE-AI",
-  "master_commit": "f28d48251cc1a695f2d01fc9e2c4efd78c6556eb",
+  "master_commit": "167b667073d825695f889a9fb51a3de57e30ac21",
   "master_read_only": true,
   "roadmap_path": "RoadMap.md",
   "roadmap_blob": "469c6f59d24e92874413ded46bef57de7d884bf0",
-  "authority": "Owner explicit adoption request 2026-12-02",
+  "authority": "Owner explicit adoption request 2026-12-02; standing verified compatible updates authorized 2026-12-02",
   "specs": {
-    ".agentique-ai/AI_SPEC.md": "dab323e28c0b0d6d4d80cfdfb88cbc79dd4a923b",
+    ".agentique-ai/AI_SPEC.md": "15e1fdb9b3c77091930c7899f29ca0668489c632",
     ".agentique-ai/AI_CODING.md": "4e63d9b0a4720424872a89f19dd1cd3034e9018f",
     ".agentique-ai/AI_REASONING.md": "7932d66e253483521eb541e91401dcdf03d5f41c",
     ".agentique-ai/AI_OPTIMIZATION.md": "f54f9db7279fb7a2c8bd060bfbd002f7c0ba9bcb",
@@ -29,5 +29,16 @@
     "TESTING.md"
   ],
   "host_discovery": "NOT_TESTED",
-  "production": "NOT_AUTHORIZED"
+  "production": "NOT_AUTHORIZED",
+  "master_repository_id": 1475905692,
+  "update_journal_blob": "d309a999ce6c85024882cce1a10d2849f28543db",
+  "applied_updates": [
+    "UPDATE-0001"
+  ],
+  "pending_updates": [],
+  "migration_status": "WEB_DOCUMENTARY_VERIFIED_LOCAL_AND_HOST_PENDING",
+  "template_revisions": {
+    "AGENTS.md": "0e28bfbce8db20bec0d4edc80d5f5331ecf13925",
+    "PROJECT.md": "5144196f0489a9afded5dc3254683e8d99dffa1a"
+  }
 }
