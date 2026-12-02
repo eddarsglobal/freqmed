@@ -1,0 +1,2 @@
+# PREMIUM-DESIGN-01 R6 — evidence boundary
+Parent 39b7a2f0e6b93b518608d73fbb5ff9259a9dc0ad. Candidate UI adds two navigable workspaces, existing passive acoustic metadata, dedicated EM equipment boundary and noneditable unavailable command fields. No backend command integration or hardware certification asserted. Historical evidence prefix unchanged; no new permissions, physical APIs or fabricated measurement. RoadMap V1.1.0 and gates preserved. Native build, navigation, localization and export tests pending; B09/B10 independent review pending. Production not authorized.
