@@ -1,0 +1,2 @@
+# Continuity
+Read RoadMap.md and docs/VALIDATION_STATUS.md for historic governance. Candidate chain BENCH-08 R4 PR #72 owner qualification 7312615100; R5 PR #73 owner block 7317467224 and FIX1 7323010884. R4 binary SHA-256 18a6c3cf92f2a247df21eed9c39c27d49c75079df6b76de3b7177f84ba07cb76. R5 found one development identity, four readable profiles in expanded search, zero compatible; profile required. Do not rebuild R4 or repeat historical tests. UX work proceeds separately. Local host and independent Bureau review pending.
