@@ -1,0 +1,33 @@
+{
+  "schema": "agentique-ai.adoption.v1",
+  "distribution": "1.0.0",
+  "master_repository": "eddarsglobal/AGENTIQUE-AI",
+  "master_commit": "f28d48251cc1a695f2d01fc9e2c4efd78c6556eb",
+  "master_read_only": true,
+  "roadmap_path": "RoadMap.md",
+  "roadmap_blob": "469c6f59d24e92874413ded46bef57de7d884bf0",
+  "authority": "Owner explicit adoption request 2026-12-02",
+  "specs": {
+    ".agentique-ai/AI_SPEC.md": "dab323e28c0b0d6d4d80cfdfb88cbc79dd4a923b",
+    ".agentique-ai/AI_CODING.md": "4e63d9b0a4720424872a89f19dd1cd3034e9018f",
+    ".agentique-ai/AI_REASONING.md": "7932d66e253483521eb541e91401dcdf03d5f41c",
+    ".agentique-ai/AI_OPTIMIZATION.md": "f54f9db7279fb7a2c8bd060bfbd002f7c0ba9bcb",
+    ".agentique-ai/AI_RESEARCH.md": "dace03c6a3305d942ba0244f277cadcd852d0cb7"
+  },
+  "template_mapping": [
+    "AGENTS.md",
+    "PROJECT.md",
+    "ARCHITECTURE.md",
+    "CONTEXT.md",
+    "DECISIONS.md",
+    "CAPABILITIES.md",
+    "ENVIRONMENT.md",
+    "BUREAU.md",
+    "RoadMap.md",
+    "RoadMapGuardian.md",
+    "STATE.md",
+    "TESTING.md"
+  ],
+  "host_discovery": "NOT_TESTED",
+  "production": "NOT_AUTHORIZED"
+}
