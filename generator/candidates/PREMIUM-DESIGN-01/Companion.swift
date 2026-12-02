@@ -69,6 +69,8 @@ struct FreqmedCompanion: App {
     var body: some Scene { WindowGroup { CompanionView() } }
 }
 
+import UIKit
+
 // Presentation only; CompanionEvidence and the R4 export format above are unchanged.
 @MainActor
 private struct CompanionView: View {
