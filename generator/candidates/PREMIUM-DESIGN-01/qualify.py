@@ -63,8 +63,8 @@ def main():
         helper.resources(app)
         import plistlib
         info=plistlib.loads((app/"Info.plist").read_bytes())
-        # Separate identifier prevents accidental replacement of the original R4 app.
-        info["CFBundleIdentifier"]="com.eddarsglobal.freqmed.companion.premium"
+        # Preserve the canonical App ID; this separate build is never installed by this script.
+        if info["CFBundleIdentifier"]!="com.eddarsglobal.freqmed.companion":raise ValueError("BUNDLE_ID")
         info["CFBundleShortVersionString"]="0.2.0"
         (app/"Info.plist").write_bytes(plistlib.dumps(info))
         subprocess.run(["/usr/bin/plutil","-lint",str(app/"Info.plist")],check=True)
