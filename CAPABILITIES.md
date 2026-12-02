@@ -1,0 +1,2 @@
+# Capabilities
+Owner-reported native CoreAudio metadata and private runtime checks succeeded; no physical output or acquisition. R4 unsigned iPhoneOS ARM64 bundle compiled, ten localization resources; not deployed. R5 compatibility checks passed, provisioning blocked. GitHub connector can inspect and publish candidate sources; local host actions require actual access or owner execution. No measured improvement, calibration, clinical ability, native UI runtime or physical identity binding claimed. MASTER write forbidden.

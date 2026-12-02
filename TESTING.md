@@ -1,0 +1,2 @@
+# Testing
+New changes only: check exact MASTER reference files, governance document presence, canonical RoadMap blob, source isolation and new UI contract. Preserve R4/R5 logs; never re-run historical suites just to report progress. Real SDK build and real device visual/accessibility tests are distinct from source review. No simulator or fabricated measurements as physical evidence. Owner runtime receipts and independent review remain separate.
