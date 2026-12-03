@@ -1,0 +1,3 @@
+# R6.2 — Swift/C native policy bridge
+
+Additive candidate, preserving R6 and R6.1. SwiftUI calls two pinned C policy functions through an imported C header. Unexpected values remain unverified; global physical denial and command unavailability remain unchanged. Version 0.5.1, same bundle ID, same localization resources and evidence envelope. The build compiles three C translation units and checks two defined symbols in the iPhoneOS executable. No signal-runtime linkage, device access, simulation, emission or authorization is claimed. Build and device execution pending; independent Bureau review pending. No main merge or installation performed.
