@@ -1,0 +1,3 @@
+# R6.3 — portable runtime linkage and negative admission
+
+Candidate 0.5.2 links the pinned portable BENCH-07-R2 C dependency graph, excluding macOS collectors and hardware APIs. The SwiftUI acoustic workspace invokes a missing-profile refusal probe; no fabricated profiles, positive session, numerical block execution or physical output. Historical R6/R6.1/R6.2 sources unchanged. The build checks nine native symbols; this is linkage, not execution evidence. Native compilation, device probe and independent Bureau review pending. Future positive lifecycle requires independently qualified coherent profiles. No production authorization.
