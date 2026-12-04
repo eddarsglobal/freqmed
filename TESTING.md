@@ -1,2 +1,6 @@
 # Testing
 New changes only: check exact MASTER reference files, governance document presence, canonical RoadMap blob, source isolation and new UI contract. Preserve R4/R5 logs; never re-run historical suites just to report progress. Real SDK build and real device visual/accessibility tests are distinct from source review. No simulator or fabricated measurements as physical evidence. Owner runtime receipts and independent review remain separate.
+
+## UPDATE-0002 — Adaptive execution
+
+For requested file or artifact delivery, select a proportionate acceptance check of the actual delivered version: reopen or consume the artifact, compare the material requirements and independently verify derived figures or source-dependent claims where applicable. Use existing tests and evidence; distinguish output integrity from real functional behavior. For software that actually implements agentic execution controls, cover the relevant trust-boundary denial, binding-limit handling, stop/revocation propagation and uncertain-outcome retry semantics using authorized isolated tests. Do not impose those product tests on projects that do not implement such functionality; no fixed checklist or mandatory extra test suite.

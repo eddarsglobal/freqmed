@@ -1,2 +1,6 @@
 # Environment
 GitHub canonical freqmed; Mac Intel owner environment with existing iPhoneOS SDK (owner R4 log). Local path is discovered by owner; keep personal paths out of public evidence. Python standard library, native SwiftUI/CoreAudio/AVFAudio; no added paid services. Retain active R4 bundle, receipts, R5 work, all repository contents and unique evidence. Before substantial work verify storage; owner reserve 200 GB where applicable. No cleanup inside repositories, no deletion without verified obsolescence and actual authority. No local host storage measurement by this adoption.
+
+## UPDATE-0002 — Adaptive execution
+
+For material agent execution, reference actual task-owned resource reservations, applicable quotas, binding limits and available accounting or cancellation mechanisms in the existing environment records. Distinguish tool capability from enforced credential/target scope, and requested limit from technically enforced limit. Use existing scoped credentials and supported expiration/revocation where appropriate; do not revoke shared credentials, stop unrelated services, invent access or claim a Markdown limit is enforced. Keep only non-sensitive references and reconcile actual resource state after interruption.

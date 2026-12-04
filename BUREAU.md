@@ -1,2 +1,6 @@
 # Bureau — FREQMED
 Preserve specialist functions B01–B10 defined in RoadMap.md: oncology, biology, biophysics, acoustic metrology, EM, instruments, DSP, scientific software, architecture/cyber/UX, safety/ethics/regulatory. These are required disciplines, not a claim that independent experts are appointed. Owner retains approval; agent analysis is not independent certification. B09 reviews design/accessibility and B10 checks visibility of OFF and physical restrictions; B04/B06 review instrument evidence before G2/G3. Review scope: design-only changes must not change scientific evidence, permitted operation or physical gates. Document actual participation and missing expertise; no simulated professional signatures.
+
+## UPDATE-0002 — Adaptive execution
+
+Where a specialist is an actual separately invoked agent or tool, apply AI_SPEC SPEC-260: convey the authorized scoped objective, applicable constraints, data-access boundaries, resource limits and stop conditions; propagate revocation and stop requests via real controls, and verify or disclose the resulting execution state. An analytical role simulated by the implementing model is not a separate execution delegate. No delegated specialist may gain authority beyond the actual grant or bypass independent qualification requirements.
