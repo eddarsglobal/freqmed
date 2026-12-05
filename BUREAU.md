@@ -4,3 +4,9 @@ Preserve specialist functions B01–B10 defined in RoadMap.md: oncology, biology
 ## UPDATE-0002 — Adaptive execution
 
 Where a specialist is an actual separately invoked agent or tool, apply AI_SPEC SPEC-260: convey the authorized scoped objective, applicable constraints, data-access boundaries, resource limits and stop conditions; propagate revocation and stop requests via real controls, and verify or disclose the resulting execution state. An analytical role simulated by the implementing model is not a separate execution delegate. No delegated specialist may gain authority beyond the actual grant or bypass independent qualification requirements.
+
+## UPDATE-0003 — Active instruction binding
+
+Apply SPEC-265. An actual Bureau execution claim must be backed by the actual authorized execution mechanism or participant, invocation or participation reference, assigned subject/revision and returned contribution or review evidence. An implementing Chat using multiple named perspectives remains AI_DOMAIN_PERSPECTIVE, not an autonomous Bureau, separate specialist meeting or independent certification. If no separate Bureau execution occurred, report it as NOT_EXECUTED for that claimed activity and identify any actual single-agent analysis separately. Do not mark an unavailable mandatory separate review as satisfied.
+
+When the implementing agent identifies material stagnation, repeated low-value experiments, unresolved integration debt or a credible superior direction under SPEC-266, proactively seek the relevant available specialist assistance before the affected consequential continuation. Assess the evidence and propose a concrete corrective path; record actual contributions and limits. If no separate invocation is available, perform honestly labelled single-agent analysis where appropriate and retain any required separate review as unresolved. Do not manufacture a meeting, add new roles automatically or amend the RoadMap without actual authority.
