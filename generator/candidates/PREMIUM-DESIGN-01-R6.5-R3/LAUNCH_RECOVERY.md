@@ -1,0 +1,3 @@
+# R6.5-R3-FIX3 — Launch-only recovery
+
+Owner Terminal evidence 2026-12-06: OS installation 0.5.3 succeeded, persistent UUID/language/theme continuity passed, launch returned CalledProcessError. Previous wrapper concealed stderr; no exact cause established. Preserve all prior evidence and installed application. Reconcile current process before a single launch attempt under existing ALLOW; verify device, installed version and exact OS-reported app path; retain actual stdout/stderr/JSON locally. Do not retry automatically or terminate processes. No installation, signing, rebuild, physical operation, MAIN or MASTER writes. Independent Bureau NOT_EXECUTED; native validation pending; four negative checks remain NOT_TESTED.
