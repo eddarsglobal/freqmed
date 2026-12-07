@@ -1,0 +1,256 @@
+{
+  "schema": "freqmed.runtime.convergence.r7.v1",
+  "source_candidate": "03cdc3a84005e2560397ae75e5aeeb319f3d5f7b",
+  "main": "d7b44a722300aa72b6434cc4ed3a18a9511fc89a",
+  "ios_reference": "0.5.4",
+  "build_recipe_blob": "14b862607f2aa10a53692d5f78a34afa8084d6a8",
+  "physical_admission": "HARD_DENIED",
+  "sources": [
+    {
+      "ref": "54fd4e6cd4a8106da12bb57fa8208ce569a4185b",
+      "source": "generator/candidates/GEN-R66/native/generator.h",
+      "sha": "9839f4390d9f17560cf6ef2447501a314f335773",
+      "destination": "core/generator.h"
+    },
+    {
+      "ref": "54fd4e6cd4a8106da12bb57fa8208ce569a4185b",
+      "source": "generator/candidates/GEN-R66/native/generator_core.c",
+      "sha": "80f35f7ec323a658699929a717d6d16ef74a3144",
+      "destination": "core/generator_core.c"
+    },
+    {
+      "ref": "54fd4e6cd4a8106da12bb57fa8208ce569a4185b",
+      "source": "generator/candidates/GEN-R66/native/output_hard_denied.c",
+      "sha": "715b0981fb961b180df9e9dcf508a7608a224270",
+      "destination": "core/output_hard_denied.c"
+    },
+    {
+      "ref": "0412c0fbe2b54298a3b1dd346c78d3b56dda0e63",
+      "source": "generator/candidates/GEN-EM-01/native/em_device_contract.h",
+      "sha": "d577e6c0f96fed003f767ee62ca74ff14e8ab69d",
+      "destination": "core/em_device_contract.h"
+    },
+    {
+      "ref": "0412c0fbe2b54298a3b1dd346c78d3b56dda0e63",
+      "source": "generator/candidates/GEN-EM-01/native/em_device_contract.c",
+      "sha": "f09603278215d960f9c7df5cc1aa812bffe0d365",
+      "destination": "core/em_device_contract.c"
+    },
+    {
+      "ref": "d4ae3fa35412595a194c5f7c323cefb169722d19",
+      "source": "generator/candidates/GEN-INTEGRATION-01/integration.h",
+      "sha": "490b09c4acb96ac9e857a6a55324c28c91c14f1f",
+      "destination": "core/integration.h"
+    },
+    {
+      "ref": "d4ae3fa35412595a194c5f7c323cefb169722d19",
+      "source": "generator/candidates/GEN-INTEGRATION-01/integration.c",
+      "sha": "c7fc2c90ea4b64aa5a5c9f25e0b202991b01b627",
+      "destination": "core/integration.c"
+    },
+    {
+      "ref": "1bd0fe8c8a07ca64301ee89e1d26b46a33d554a3",
+      "source": "generator/candidates/GEN-INTEGRATION-02/session.h",
+      "sha": "2376cab6bda0afb65da3d26e463c3cefba5f039b",
+      "destination": "core/session.h"
+    },
+    {
+      "ref": "1bd0fe8c8a07ca64301ee89e1d26b46a33d554a3",
+      "source": "generator/candidates/GEN-INTEGRATION-02/session.c",
+      "sha": "b674b1ba9b5baad7eed8f083efda1726d81ec6d9",
+      "destination": "core/session.c"
+    },
+    {
+      "ref": "1bd0fe8c8a07ca64301ee89e1d26b46a33d554a3",
+      "source": "generator/candidates/GEN-INTEGRATION-02/session_clock.h",
+      "sha": "0bd6de2e64d51f46e9d705548f5b73f3d4f6691b",
+      "destination": "core/session_clock.h"
+    },
+    {
+      "ref": "1bd0fe8c8a07ca64301ee89e1d26b46a33d554a3",
+      "source": "generator/candidates/GEN-INTEGRATION-02/session_clock.c",
+      "sha": "2ff29e1b367fa7fe0982f9af58c9b233d0945230",
+      "destination": "core/session_clock.c"
+    },
+    {
+      "ref": "f20aa44d921c5455cd015eddb1bcde05549843a0",
+      "source": "generator/candidates/GEN-PLATFORM-03/binding.h",
+      "sha": "f0c2cf430d59a46ffdf09938c86fea375d0a87f0",
+      "destination": "core/binding.h"
+    },
+    {
+      "ref": "f20aa44d921c5455cd015eddb1bcde05549843a0",
+      "source": "generator/candidates/GEN-PLATFORM-03/binding.c",
+      "sha": "6c5194155ac8f6beaa782d0930b141bde6bdfa51",
+      "destination": "core/binding.c"
+    },
+    {
+      "ref": "6da9688f384beb020fd7f311ce96dc29330de5db",
+      "source": "generator/candidates/GEN-PLATFORM-04/monitor.h",
+      "sha": "ceebd9f876ba54788754c6b14b2bfdf5b288dedc",
+      "destination": "core/monitor.h"
+    },
+    {
+      "ref": "6da9688f384beb020fd7f311ce96dc29330de5db",
+      "source": "generator/candidates/GEN-PLATFORM-04/monitor.c",
+      "sha": "3874ef72b7a597db14489c7cc384c7965dc00667",
+      "destination": "core/monitor.c"
+    },
+    {
+      "ref": "19800411015599ab98c9b854024c0a125a4c7a4e",
+      "source": "generator/candidates/GEN-PLATFORM-05/recovery.h",
+      "sha": "13dfea669ce0a4409914b419521b2d704492aaf9",
+      "destination": "core/recovery.h"
+    },
+    {
+      "ref": "19800411015599ab98c9b854024c0a125a4c7a4e",
+      "source": "generator/candidates/GEN-PLATFORM-05/recovery.c",
+      "sha": "42707299d531619b07ca1dba0288b5a41c1aaa54",
+      "destination": "core/recovery.c"
+    },
+    {
+      "ref": "ef22815a739db53288d72890d6a3d217eb26417c",
+      "source": "generator/candidates/GEN-PLATFORM-07/readiness.h",
+      "sha": "6cf37fdf6c67c53779215e2efac89ceda386050a",
+      "destination": "core/readiness.h"
+    },
+    {
+      "ref": "ef22815a739db53288d72890d6a3d217eb26417c",
+      "source": "generator/candidates/GEN-PLATFORM-07/readiness.c",
+      "sha": "f35962888553f03a8f3d193661ea5b5d2402ff8e",
+      "destination": "core/readiness.c"
+    },
+    {
+      "ref": "8a1b5ce4bc653c725bfe473dea7301a934907dff",
+      "source": "generator/candidates/GEN-PLATFORM-08/assembly.h",
+      "sha": "5fd071fe53c737bd1a8b744d6defcf0e9dfdbc14",
+      "destination": "core/assembly.h"
+    },
+    {
+      "ref": "8a1b5ce4bc653c725bfe473dea7301a934907dff",
+      "source": "generator/candidates/GEN-PLATFORM-08/assembly.c",
+      "sha": "f508b864970512cdbc232bf831f222aa3cfe4fe1",
+      "destination": "core/assembly.c"
+    },
+    {
+      "ref": "ca86bb06b9f424716d277d4fa4a4998970062de6",
+      "source": "generator/candidates/GEN-PLATFORM-09/digital_signal.h",
+      "sha": "1c087aa661a238d0c69e592d47a6cea8dcc1d07e",
+      "destination": "core/digital_signal.h"
+    },
+    {
+      "ref": "ca86bb06b9f424716d277d4fa4a4998970062de6",
+      "source": "generator/candidates/GEN-PLATFORM-09/digital_signal.c",
+      "sha": "5239fc6f204fef96f84e09dee35ea74918f80d0c",
+      "destination": "core/digital_signal.c"
+    },
+    {
+      "ref": "5f78e64bb6824ca03f7ae01cee718b35a26c0385",
+      "source": "generator/candidates/BENCH-03/lifecycle.h",
+      "sha": "73a5b79606aada3e76b66e12c4c04142a92ac4b3",
+      "destination": "core/lifecycle.h"
+    },
+    {
+      "ref": "5f78e64bb6824ca03f7ae01cee718b35a26c0385",
+      "source": "generator/candidates/BENCH-03/lifecycle.c",
+      "sha": "c0214616a535f08f538da668c72b6b85f6fb0dc5",
+      "destination": "core/lifecycle.c"
+    },
+    {
+      "ref": "d9ba65bc0a4d5ef02838384242f78a11503511a0",
+      "source": "generator/candidates/BENCH-04/transport.h",
+      "sha": "36b5fc865b218ce10940a30c0510ca9a47562a11",
+      "destination": "core/transport.h"
+    },
+    {
+      "ref": "d9ba65bc0a4d5ef02838384242f78a11503511a0",
+      "source": "generator/candidates/BENCH-04/transport.c",
+      "sha": "dfc9bbfb010e09e7413c1a42e87282d335e1bf33",
+      "destination": "core/transport.c"
+    },
+    {
+      "ref": "732ef2a86a4ac85ad2fac4656f295fee27b131bc",
+      "source": "generator/candidates/BENCH-05/rt_queue.h",
+      "sha": "317646f92999e87239e54d6133f3563c862ac184",
+      "destination": "core/rt_queue.h"
+    },
+    {
+      "ref": "732ef2a86a4ac85ad2fac4656f295fee27b131bc",
+      "source": "generator/candidates/BENCH-05/rt_queue.c",
+      "sha": "660672233fd4127a5acb0368e3a83308d226eb7b",
+      "destination": "core/rt_queue.c"
+    },
+    {
+      "ref": "435bfb1d6bd682eeb179c90cfdb23456f595e0ec",
+      "source": "generator/candidates/BENCH-06-R2/output_resource.h",
+      "sha": "cdbac4fd679830004794cc2de5630c12930b0c14",
+      "destination": "core/output_resource.h"
+    },
+    {
+      "ref": "435bfb1d6bd682eeb179c90cfdb23456f595e0ec",
+      "source": "generator/candidates/BENCH-06-R2/output_resource.c",
+      "sha": "e0e7fd1d5b310048ca6a7e25a0063cbdf26d1817",
+      "destination": "core/output_resource.c"
+    },
+    {
+      "ref": "0652ad4a6ac93a0bc6f0ec4c52f05a038bf79b90",
+      "source": "generator/candidates/BENCH-06-R3/interlock.h",
+      "sha": "2ddb1bfe3b0a1486ba518f2d7bbc05230d0f4262",
+      "destination": "core/interlock.h"
+    },
+    {
+      "ref": "0652ad4a6ac93a0bc6f0ec4c52f05a038bf79b90",
+      "source": "generator/candidates/BENCH-06-R3/interlock.c",
+      "sha": "fd2fe91bbd20983965346fa2baaad3f4f58addf3",
+      "destination": "core/interlock.c"
+    },
+    {
+      "ref": "f1a3bcd2d1356b5414dca1cc987b9e05be0a725e",
+      "source": "generator/candidates/BENCH-07/duplex.h",
+      "sha": "9c342b4826091d5e562cdbaaf00ac87edac9ac65",
+      "destination": "core/duplex.h"
+    },
+    {
+      "ref": "f1a3bcd2d1356b5414dca1cc987b9e05be0a725e",
+      "source": "generator/candidates/BENCH-07/duplex.c",
+      "sha": "a3665f0a472c00e0fc98ec923e3909d9f02adb43",
+      "destination": "core/duplex.c"
+    },
+    {
+      "ref": "6069efadfc1849b1ef2b1654edded4cc6028f116",
+      "source": "generator/candidates/BENCH-07-R2/runtime.h",
+      "sha": "a4c4dde59c2fbd6c95ff956a0fcba134674802fd",
+      "destination": "core/runtime.h"
+    },
+    {
+      "ref": "6069efadfc1849b1ef2b1654edded4cc6028f116",
+      "source": "generator/candidates/BENCH-07-R2/runtime.c",
+      "sha": "1892f3ccb17c149202be172ca96680ac139d1679",
+      "destination": "core/runtime.c"
+    },
+    {
+      "ref": "03cdc3a84005e2560397ae75e5aeeb319f3d5f7b",
+      "source": "generator/candidates/PREMIUM-DESIGN-01-R6/binding.c",
+      "sha": "12f7dc4649be196b904228a44afac51fae833547",
+      "destination": "policy/binding.c"
+    },
+    {
+      "ref": "03cdc3a84005e2560397ae75e5aeeb319f3d5f7b",
+      "source": "generator/candidates/PREMIUM-DESIGN-01-R6/binding.h",
+      "sha": "a39b7338bcb60ad399e75681c6af1e1411ce4bc3",
+      "destination": "policy/binding.h"
+    },
+    {
+      "ref": "03cdc3a84005e2560397ae75e5aeeb319f3d5f7b",
+      "source": "generator/candidates/PREMIUM-DESIGN-01-R6.4/r63_bridge.c",
+      "sha": "217b25d1f9c86cea8b098a410d4ef80370589a0f",
+      "destination": "bridge/r63_bridge.c"
+    },
+    {
+      "ref": "03cdc3a84005e2560397ae75e5aeeb319f3d5f7b",
+      "source": "generator/candidates/PREMIUM-DESIGN-01-R6.4/r63_bridge.h",
+      "sha": "ce8bf85824c416c8385967a2cd1b4a2f9a1ef860",
+      "destination": "bridge/r63_bridge.h"
+    }
+  ]
+}
